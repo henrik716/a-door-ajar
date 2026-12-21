@@ -7620,10 +7620,23 @@
    {
     "rel": "behind",
     "to": "kant-forms-of-mind"
+   },
+   {
+    "rel": "behind",
+    "to": "kants-elastic-balls"
    }
   ],
   "added": "2026-10-28",
-  "conversation": "deepdive"
+  "conversation": "deepdive",
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "text": "Koblet til kulene i den tredje paralogismen.",
+    "fields": [
+     "links"
+    ]
+   }
+  ]
  },
  {
   "id": "kant-forms-of-mind",
@@ -7648,6 +7661,48 @@
   ],
   "added": "2026-10-28",
   "conversation": "deepdive"
+ },
+ {
+  "id": "kants-elastic-balls",
+  "type": "position",
+  "region": "self",
+  "label": "Kants kuler: innenfra kan ingen se om det er den samme",
+  "short": "Kants kuler",
+  "strength": "position",
+  "text": "En kule som treffer en lik kule, gir fra seg hele bevegelsen sin. Kant ba oss tenke oss det samme med sinn: den første gir tilstanden sin, og bevisstheten om den, videre til den neste, og den neste til den tredje. Den siste ville kjenne alt sammen som sitt eget, og likevel ikke ha vært den samme hele veien. «Jeg» følger alltid med og kjennes alltid likt, også om det som bærer det, var byttet ut. At noe kjennes som mitt gjennom tid, viser derfor ikke at det er den samme som opplever. Kant sa ikke at slike bytter skjer, bare at vi ikke kan se det innenfra. Avsnittet står i førsteutgaven fra 1781, og han skrev kapittelet om i den neste. For Alfred går det begge veier. Om en kopi, eller en strøm etter ham, kjentes som ham fra innsiden, ville det ikke avgjort saken. Og om den ikke kjentes som hans, ville det heller ikke vist at det ikke var ham. Det om Alfred er vår lesning.",
+  "sources": [
+   {
+    "title": "Immanuel Kant, Kritik der reinen Vernunft, førsteutgaven (1781), tredje paralogisme, A361–364",
+    "url": "https://www.gutenberg.org/ebooks/6342"
+   }
+  ],
+  "links": [
+   {
+    "rel": "qualifies",
+    "to": "mineness",
+    "note": "minheten nå viser ikke at det er den samme over tid"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "same-from-inside",
+    "note": "det samme poenget, over tid i stedet for mellom mange"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "flame-through-the-night"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "his-only-in-history",
+    "note": "at den ikke kjennes som hans, avgjør ikke at den ikke er det"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "teleporter"
+   }
+  ],
+  "added": "2026-12-21",
+  "conversation": "map"
  },
  {
   "id": "kastrup",
@@ -8756,6 +8811,53 @@
   ],
   "added": "2026-10-29",
   "conversation": "deepdive"
+ },
+ {
+  "id": "memories-in-one-me-in-another",
+  "type": "question",
+  "region": "self",
+  "label": "Minnene i én hund, «meg» i en annen?",
+  "short": "Minnene eller «meg»?",
+  "own": true,
+  "status": "planned",
+  "text": "Devor og Baron legger «meg inni» i hjernestammen og innholdet i hjernebarken. Holder det, kan prøven med hjernen i en ny hund deles i to. Tenk at hjernebarken til Alfred, med lukten av deg og alt han visste, ble satt inn i én hund. Hjernestammen hans, den som kjente alt dette, ble satt inn i en annen, sammen med en hjernebark som aldri har møtt deg. Den første løper til døra når du kommer. Den andre vet ikke hvem du er, men er kanskje den som var der hele tiden. Hvilken er Alfred? Ubrutt struktur svarer ikke alene, for begge har en ubrutt del av ham. Om halvdelene svarte du at begge er ham, men der fikk begge det samme. Her får de hver sin ting. Etter McMahan følger identiteten evnen til å oppleve, og det blir den andre hunden hvis teorien holder. Etter Parfit teller sammenhengene, og det blir den første. Spørsmålet skiller også hvem han var for deg, fra hvem han var for seg selv. Det er et tankeforsøk: ingen vet om noe slikt er mulig, og teorien det bygger på, er omstridt. Ikke gravd ennå.",
+  "links": [
+   {
+    "rel": "presupposes",
+    "to": "brainstem-theory"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "brain-transplant"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "two-halves-two-dogs"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "what-makes-him-this-one",
+    "note": "hvilken del av hjernen er bæreren?"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "capacity-not-content"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "measured-by-content"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "good-enough-carrier"
+   },
+   {
+    "rel": "challengesWord",
+    "to": "word-same"
+   }
+  ],
+  "added": "2026-12-21",
+  "conversation": "map"
  },
  {
   "id": "memory-in-the-brain",
@@ -15265,6 +15367,49 @@
   "conversation": "map"
  },
  {
+  "id": "ungers-oscar",
+  "type": "position",
+  "region": "self",
+  "label": "Ungers hund Oscar",
+  "strength": "position",
+  "text": "Unger har skrevet om akkurat dette for en hund. Han tenker seg hunden din, Oscar, og en annen hund som er helt lik ham. De to sinnene er to, også om de er like i alt, for det ene bæres av Oscars hjerne og det andre av den andres. Tar Oscars sinn slutt, er Oscar borte, selv om den like hunden lever videre. Flyttes hjernen hans til en ny kropp, følger Oscar med. Unger prøver det med et spørsmål: hvis du bare tenkte på Oscar, hvem av de to ville du spart for smerte? Han mener vi følger hjernen, ikke kroppen. Oscar trenger ikke være en person for dette. Det holder at han kan kjenne noe. Det må heller ikke være levende vev: byttes hjernecellene ut litt etter litt med noe annet, og sinnet holdes oppe hele veien, er det fortsatt Oscar. Det ligner mye på svarene dine om bæreren. Men Unger bygger på hva vi tror og bryr oss om, ikke på noe som er målt, og han går stort sett ut fra at sinnet bæres av hjernen. Animalismen, som han skriver mot, sier at Oscar er dyret.",
+  "sources": [
+   {
+    "title": "Peter Unger, The Survival of the Sentient, Philosophical Perspectives 14 (2000)",
+    "url": "https://doi.org/10.1111/0029-4624.34.s14.17"
+   }
+  ],
+  "links": [
+   {
+    "rel": "supports",
+    "to": "carrier-view"
+   },
+   {
+    "rel": "contradicts",
+    "to": "animalism"
+   },
+   {
+    "rel": "answers",
+    "to": "brain-transplant"
+   },
+   {
+    "rel": "answers",
+    "to": "self-questions-for-a-dog",
+    "note": "det holder å kunne kjenne noe, han trenger ikke være en person"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "your-thoughts-on-carrier"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "copy-helps-only-if"
+   }
+  ],
+  "added": "2026-12-21",
+  "conversation": "map"
+ },
+ {
   "id": "unpaintable",
   "type": "insight",
   "region": "borderland",
@@ -15623,6 +15768,89 @@
   "conversation": "deepdive"
  },
  {
+  "id": "what-makes-him-this-one",
+  "type": "insight",
+  "region": "core",
+  "label": "Det som gjør lytteren til hans, er trolig ikke noe han kjente",
+  "short": "Hva som gjør ham til denne",
+  "strength": "position",
+  "own": true,
+  "text": "Gravestedet hadde to svar: det individuelle sitter i lytteren, eller i innholdet. Ingen av dem ser ut til å holde alene. Tenk på en tvilling av Alfred, lik i alt, som ligger på det samme slags gresset og kjenner nøyaktig det samme. Var det innholdet som gjorde ham til ham, burde det bare vært én. Bostrom har argumentert for at det er to: smerten til den ene blir ikke mindre av at det finnes en maken et annet sted. Minheten skiller dem heller ikke så lett. Zahavi mener at den gjør det, for hver opplevelse er gitt for sin egen. Men den er der på samme måte hos begge. Den sier at opplevelsen er noens, ikke hvem sin. Og Kants kuler viser at den ikke sier om det er den samme over tid. Det som er igjen, er bæreren: at det var akkurat denne hjernen, med akkurat denne veien bak seg. Det var ikke noe Alfred kunne kjenne. Likevel kan det være det som gjorde at det var han. Svaret krever verken minner eller fortelling, så det gjelder like fullt for en hund. Tre ting følger. Er bæreren hjernen, var lytteren hans helt inn, og den sluttet med ham. Tas opplevelsen imot, kan noe fortsette, men uten bæreren er det ingenting som gjør det til hans, og da er det havet eller støvet. En egen strøm trenger en bærer til, som er hans og ikke er hjernen, slik Swinburnes sjel er. Motstanden er reell. Zuboff er enig i at ingenting man kan kjenne, skiller de to, og slutter at det da bare finnes én som opplever. Bostrom svarer at to hjerner gir to strømmer, men argumentene hans handler om hva som ellers ville blitt urimelig, og han sier selv at han ikke tar opp hvem som er hvem. Zahavi ville sagt nei fra starten. Og ingen av dem sier hvorfor det var akkurat dette perspektivet som var tent. Dette er vår egen slutning, og den er ikke prøvd. Den lander på standpunktet du alt har, ubrutt struktur. Det er en grunn til å prøve den hardere, ikke til å tro mer på den.",
+  "sources": [
+   {
+    "title": "Dan Zahavi, Self and Other: Exploring Subjectivity, Empathy, and Shame (2014), om tvillingene Mick og Mack, lest i gjengivelse",
+    "url": "https://doi.org/10.1093/acprof:oso/9780199590681.001.0001"
+   },
+   {
+    "title": "Juan Diego Bogotá, Embodied mineness and background agency: a neurophenomenological approach to the minimal self, Synthese 207 (2026)",
+    "url": "https://doi.org/10.1007/s11229-026-05624-8"
+   },
+   {
+    "title": "Nick Bostrom, Quantity of Experience: Brain-Duplication and Degrees of Consciousness, Minds and Machines 16 (2006)",
+    "url": "https://nickbostrom.com/papers/duplication.pdf"
+   }
+  ],
+  "links": [
+   {
+    "rel": "qualifies",
+    "to": "where-the-individual-sits",
+    "note": "et tredje svar: bæreren"
+   },
+   {
+    "rel": "answers",
+    "to": "his-own-listener",
+    "note": "ja, hvis bæreren var hans egen"
+   },
+   {
+    "rel": "presupposes",
+    "to": "carrier-view"
+   },
+   {
+    "rel": "qualifies",
+    "to": "what-level-5-requires",
+    "note": "det holder ikke at det individuelle sitter i strømmen, den må ha en bærer som er hans"
+   },
+   {
+    "rel": "supports",
+    "to": "points-to-the-ocean",
+    "note": "uten bæreren er det ingenting som gjør det som fortsetter, til hans"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "kants-elastic-balls"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "ungers-oscar"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "guillot-mineness",
+    "note": "det som gjør strømmen til akkurat denne, er lånt fra kroppen og hjernen"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "swinburne-soul"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "open-individualism",
+    "note": "samme observasjon, motsatt slutning"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "vertiginous-question"
+   },
+   {
+    "rel": "relatedTo",
+    "to": "brainstem-theory",
+    "note": "et «meg» uten innhold er likt hos alle"
+   }
+  ],
+  "added": "2026-12-21",
+  "conversation": "map"
+ },
+ {
   "id": "what-was-the-carrier",
   "type": "insight",
   "region": "core",
@@ -15737,7 +15965,7 @@
   "strength": "position",
   "own": true,
   "status": "frontier",
-  "text": "Spørsmålet om det fantes en lytter som var hans, avhenger av hvor det individuelle sitter. Sitter det i selve lytteren, slik Zahavi og buddhismens strøm sier, var lytteren hans helt inn, og kunne den fortsette, ville den vært ham. Sitter det i innholdet og selvmodellen, slik Metzinger, Advaita og Kastrup sier, var lytteren aldri bare hans, og det som eventuelt fortsetter, er havet. Kastrups bilde åpner for at vannet blir med. For en hund er spørsmålet ekstra skarpt, men på en annen måte enn kartet først skrev. Alfred hadde trolig lite av det fortellende selvet, historien om seg selv, men trolig det minimale: å være noen, et sted, i en kropp. Sitter det individuelle i fortellingen, var grensen mellom ham og havet tynnere hos ham. Sitter det i kjernen av selvmodellen, som er kroppslig, var den ikke nødvendigvis det.",
+  "text": "Spørsmålet om det fantes en lytter som var hans, avhenger av hvor det individuelle sitter. Sitter det i selve lytteren, slik Zahavi og buddhismens strøm sier, var lytteren hans helt inn, og kunne den fortsette, ville den vært ham. Sitter det i innholdet og selvmodellen, slik Metzinger, Advaita og Kastrup sier, var lytteren aldri bare hans, og det som eventuelt fortsetter, er havet. Kastrups bilde åpner for at vannet blir med. For en hund er spørsmålet ekstra skarpt, men på en annen måte enn kartet først skrev. Alfred hadde trolig lite av det fortellende selvet, historien om seg selv, men trolig det minimale: å være noen, et sted, i en kropp. Sitter det individuelle i fortellingen, var grensen mellom ham og havet tynnere hos ham. Sitter det i kjernen av selvmodellen, som er kroppslig, var den ikke nødvendigvis det. Gravd første gang 21. desember. Ingen av de to svarene ser ut til å holde alene. En tvilling som kjente nøyaktig det samme, ville trolig vært en annen, så innholdet er ikke nok. Minheten er der på samme måte hos begge, så den sier at opplevelsen er noens, ikke hvem sin. Et tredje svar er bæreren: akkurat denne hjernen, med veien den kom. Da var lytteren hans helt inn, uten at noe i den var merket med ham. Åpent: om Zahavi likevel har rett i at minheten skiller alene, om Zuboff har rett i at det da bare finnes én, og hvilken del av hjernen som er bæreren.",
   "links": [
    {
     "rel": "answers",
@@ -15767,6 +15995,13 @@
    {
     "date": "2026-11-03",
     "text": "Den siste setningen rettet etter gravingen om selvet hos en hund. Det tynne hos Alfred var trolig fortellingen, ikke hele selvmodellen, så grensen mot havet var ikke nødvendigvis tynnere hos ham.",
+    "fields": [
+     "text"
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "text": "Gravd første gang. La til et tredje svar, bæreren, etter tvillingene hos Zahavi, Bostroms to hjerner og Kants kuler.",
     "fields": [
      "text"
     ]
