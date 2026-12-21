@@ -1809,6 +1809,57 @@
       ]
     },
     {
+      "@id": "n:brainstem-theory",
+      "@type": "v:Position",
+      "label": {
+        "nb": "Den som kjenner, sitter i hjernestammen"
+      },
+      "text": {
+        "nb": "Devor og Baron la i 2026 fram en teori om at «meg inni», det å være noen i det hele tatt, blir til i hjernestammen og ikke i hjernebarken. Hjernebarken lager innholdet: det vi ser, hører og kjenner igjen. Hjernestammen velger hva av det som skal kjennes. Lukker du øynene og holder for ørene, er det meste av innholdet borte, men du er der like fullt. Derfor mener de at «meg inni» ikke er summen av innholdet, og at det er enten av eller på, ikke noe man har mer eller mindre av. De bygger på smerte. Strøm i hjernebarken gir sjelden smerte, men det gjør strøm lenger ned. Store skader i hjernebarken tar bort evner, men ikke smerten eller det å være ved bevissthet. Små skader i hjernestammen kan gi koma. Holder teorien, hadde Alfred trolig et «meg» like fullt som ditt, for det krever ingen fortelling om seg selv. Forfatterne regner med at pattedyr kjenner smerte, men sier at ingen kan vite det sikkert om fisk og krypdyr. Men da satt det også i en del av hjernen som sluttet å virke da han døde. Forfatterne mener at hjernestammen lager lytteren. Funnene deres avgjør det ikke. At alt blir borte når et sted skades, er også det James ville ventet av en bryter, og de sier selv at de ikke vet hvordan noe der blir til opplevelse. Deres egne forsøk viser at bryter og kilde ikke er det samme: litt bedøvelse i ett lite område slo ut rottene, men da bare det området ble ødelagt, våknet de igjen. Først større skader rundt det ga koma, og det er vist hos seks rotter. Dette er en hypotese, ikke et nytt forsøk. Mye av grunnlaget passer også med at opplevelsen lages i hjernebarken, som trenger hjernestammen for å være på. Noen mener dessuten at insula, et område i hjernebarken, er et senter for smerte. Barna uten hjernebark viser tegn til glede og smerte, men kan ikke si fra om det. Det som gjelder Alfred og lytteren, er vår lesning."
+      },
+      "region": "v:consciousness",
+      "strength": "v:contested",
+      "shortLabel": {
+        "nb": "Hjernestammeteorien"
+      },
+      "conversation": "v:map",
+      "created": "2026-12-21",
+      "sources": [
+        "https://doi.org/10.1177/10738584261470362",
+        "https://doi.org/10.1016/S0304-3959(01)00345-1"
+      ],
+      "supports": [
+        "n:dogs-have-an-inside"
+      ],
+      "relatedTo": [
+        "n:feelings-below-the-cortex",
+        "n:brainstem-switch",
+        "n:program-and-listener",
+        "n:listener-tied-to-life",
+        "n:filter-theory",
+        "n:brain-wakefulness",
+        "n:awareness-without-me",
+        "n:self-questions-for-a-dog"
+      ],
+      "contradicts": [
+        "n:global-workspace"
+      ],
+      "notes": [
+        "v:supports n:dogs-have-an-inside: det som gjør at noe kjennes, sitter i en del av hjernen hunder og mennesker deler",
+        "v:relatedTo n:feelings-below-the-cortex: samme retning, men begynner med smerten og legger følelsene et annet sted",
+        "v:relatedTo n:brainstem-switch: kilden eller bare bryteren?",
+        "v:contradicts n:global-workspace: det som kjennes, trenger ikke kringkastes i hjernebarken",
+        "v:relatedTo n:program-and-listener: skiller innholdet fra den som kjenner, og mener at hjernen lager begge",
+        "v:relatedTo n:filter-theory: en bryter passer også med James",
+        "v:relatedTo n:brain-wakefulness: begge finner noe under innholdet, og legger det i hjernen",
+        "v:relatedTo n:awareness-without-me: her er «meg» med også når innholdet er borte",
+        "v:relatedTo n:self-questions-for-a-dog: dette «meg» krever ingen fortelling om seg selv"
+      ],
+      "strengthensDerived": [
+        "n:not-knowing-is-not-new"
+      ]
+    },
+    {
       "@id": "n:buddha",
       "@type": "v:Thinker",
       "label": {
@@ -13593,6 +13644,43 @@
       ],
       "leadsTo": [
         "n:still-trap"
+      ]
+    },
+    {
+      "@id": "n:tissue-back-from-glass",
+      "@type": "v:Finding",
+      "label": {
+        "nb": "Hjernevev virket igjen etter full stans"
+      },
+      "text": {
+        "nb": "Forskere i Erlangen kjølte i 2026 ned hjernevev fra mus til glass, uten iskrystaller. Da står alt stille, også molekylene. Etter opptil en uke ble vevet varmet opp igjen. Nervecellene fyrte, de sendte signaler til hverandre, og mekanismen bak læring og minne virket. De kjølte også ned hele hjerner mens de lå i hodeskallen, men undersøkte dem bare i snitt etterpå, og bare én av tre omganger ga vev som kunne måles. Ikke alt virket som før: noen celler fyrte dårligere, og noen av de raske tilpasningene var svakere. Ingen hjerne ble vekket, og ingen vet om et bestemt minne overlevde. Snittene ble bare fulgt i noen timer, for slike snitt går i oppløsning etter 10 til 15 timer uansett. For kartet betyr det at et lite stykke av rekken mellom pause og kopi ikke lenger bare er et tankeeksperiment: alt kan stanse og begynne igjen når strukturen er hel. Det taler for at det er strukturen som bærer evnen, og at ingenting trenger å holdes i gang imens. Men det er vist for vev, ikke for noen som opplever. Og det gir ingen vei tilbake for en hjerne som er gått i oppløsning, for da er det strukturen som er borte. Forskerne sier selv at forsøket ikke ligner på det som skjer rundt en død. Hva det betyr for pausen, er vår lesning."
+      },
+      "region": "v:borderland",
+      "strength": "v:supported",
+      "shortLabel": {
+        "nb": "Vevet som ble til glass"
+      },
+      "conversation": "v:map",
+      "created": "2026-12-21",
+      "sources": [
+        "https://doi.org/10.1073/pnas.2516848123",
+        "https://doi.org/10.1073/pnas.2605838123"
+      ],
+      "relatedTo": [
+        "n:pause-or-copy",
+        "n:stream-needs-a-carrier",
+        "n:good-enough-carrier",
+        "n:unbroken-path",
+        "n:engrams"
+      ],
+      "supports": [
+        "n:death-is-not-a-pause"
+      ],
+      "notes": [
+        "v:relatedTo n:pause-or-copy: det første stykket av rekken som er prøvd, i vev",
+        "v:supports n:death-is-not-a-pause: det er ikke stoppet som skiller, men om strukturen står",
+        "v:relatedTo n:stream-needs-a-carrier: strukturen kan stå gjennom full stans",
+        "v:relatedTo n:engrams: mekanismen virket, men ingen bestemte minner er prøvd"
       ]
     },
     {
